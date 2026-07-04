@@ -1,0 +1,5 @@
+Judge,0.322
+Witt,0.332
+Soto,0.288
+Ohtani,0.310
+Guerrero,0.323
